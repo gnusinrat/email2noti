@@ -4,7 +4,9 @@
 ---
 
 # настройка
-- скачайте скрипт python
+- скачайте python с добавлением в path
+- откройте терминал и напишите команду "pip install google-api-python-client google-auth-httplib2 google-auth-oauthlib pystray plyer pillow"
+- скачайте скрипт python через этот сайт
 - создайте новый проект в google cloud и добавьте себя как тестового пользователя
 - подключите gmail api через раздел api library
 - создайте новый ключ в разделе credentials
